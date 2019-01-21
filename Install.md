@@ -9,12 +9,6 @@ sudo apt-get install influxdb
 sudo systemctl start influxdb
 </code></pre>
 
-# GPIO
-<pre><code>
-sudo apt-get install rpi.gpio
-</code></pre>
-
-
 # Setup service
 <pre><code>
 sudo nano /lib/systemd/system/pulseCounter.service
