@@ -8,6 +8,48 @@ Welcome to the pulseLogger wiki!
                      +-----+             +-----+             
                    Pulse                                      
 
-![](https://www.electronics-notes.com/images/transistor-phototransistor-common-emitter-circuit-01.svg)
-
+                                                             
+                                                             
+                                                             
+                                                             
+                                                             
+                                                             
+                               3V3                           
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |                           
+                              +--+--+                        
+                              |10k  |                        
+                              |     |                        
+                              |     |                        
+                              |     |                        
+                              |     |                        
+                              |     |                        
+                              +--+--+                        
+                                 |                           
+                                 |                           
+                                 |                           
+                                 |              PulseIn      
+                                 +-------------------------->
+                                 |                           
+                                 |                           
+                                 |                           
+                   |             |                           
+                   |             |                           
+                |  |     +-------+------+                    
+                |  +---> | SFH 3310     |                    
+                |        |              |                    
+                +---->   |              |                    
+                         +-------+------+                    
+                                 |                           
+                                 |                           
+                                 |                           
+                             ----+----                       
+                               ------                        
+                                ----                         
 
