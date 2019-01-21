@@ -16,7 +16,7 @@ sudo nano /lib/systemd/system/pulseCounter.service
 
 <pre><code>
  [Unit]
- Description=My Sample Service
+ Description=My pulse counter Service
  After=multi-user.target
 
  [Service]
