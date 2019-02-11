@@ -9,10 +9,7 @@ Welcome to the pulseLogger wiki!
                    Pulse                                      
 
                                                              
-                                                             
-                                                             
-                                                             
-                                                             
+                                                                                       
                                                              
                                3V3                           
                                  |                           
@@ -53,3 +50,21 @@ Welcome to the pulseLogger wiki!
                                -----                        
                                 ---                         
 
+
+## Autostart
+
+/lib/systemd/system/PulseCounter.service 
+
+ [Unit]
+ Description=My pulse counter Service
+ After=multi-user.target
+
+ [Service]
+ Type=idle
+ WorkingDirectory=/home/pi/projects/git/pulseLogger/
+ ExecStart=/usr/bin/python3 /home/pi/projects/git/pulseLogger/pulseCounter.py
+ User=pi
+ Restart=always
+
+ [Install]
+ WantedBy=multi-user.target
