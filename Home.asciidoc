@@ -11,7 +11,7 @@ Welcome to the pulseLogger wiki!
                                                              
                                                                                        
                                                              
-                                                    PulseInRpi      
+                                                    PulseInRpi  (internal pull up enabled)    
                                  +-------------------------->
                                  |                           
                                  |                           
